@@ -19,7 +19,7 @@ Keeps mechanical pencils and their bits together on the wall.
 
 ## Pegs
 
-Four split pegs snap into the holes. They're about 7 × 4.6 mm across and 26 mm apart, made for a pegboard with 1/4 in holes on a 1 in grid. Boards vary, so test one before you print a batch.
+Four split pegs snap into the holes. They're about 7 × 4.6 mm across and 25.4 mm apart, made for a pegboard with 1/4 in holes on a 1 in grid. Boards vary, so test one before you print a batch.
 
 ## Printing
 
@@ -32,7 +32,7 @@ This is the last version I printed. I haven't kept notes on the fit, so check th
 
 ## About this design
 
-I drew this in Fusion 360. The pictures are 3D renders, not photos of the print.
+I drew this in Fusion 360. The pictures are 3D renders, not photos of the print, and this page was written with AI help.
 
 ## Licence
 

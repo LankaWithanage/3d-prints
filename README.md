@@ -26,7 +26,7 @@ Things I've designed for around the house and workshop. Each folder has print-re
 | [Wide angled phone stand](models/phone-stand) | My last printed version. No fit notes recorded |
 | [Raspberry Pi Zero 2 W case with camera cover](models/pi-zero-2w-case) | Base version 5, lid and camera cover version 2. No fit notes recorded |
 | [Triangular window blind guide](models/window-blind-guide) | Rebuilt from my fifth version. The rebuild hasn't been printed |
-| [Narrow vacuum crevice nozzle (35 mm hose)](models/vacuum-crevice-nozzle) | Rebuilt from my second version. The rebuild hasn't been printed |
+| [Narrow vacuum crevice nozzle (35.6 mm outside, 32 mm inside)](models/vacuum-crevice-nozzle) | Rebuilt from my second version. The rebuild hasn't been printed |
 | [Snap-in pegboard bin](models/pegboard-bin) | My last printed version. No fit notes recorded |
 | [Snap-in pegboard holder for pencils and leads](models/pegboard-pencil-holder) | My last printed version. No fit notes recorded |
 | [Snap-in pegboard ring for a mini vacuum](models/pegboard-mini-vac-ring) | My last printed version. No fit notes recorded |

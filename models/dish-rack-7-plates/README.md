@@ -30,7 +30,7 @@ This is the last version I printed. I haven't kept notes on the fit, so check th
 
 ## About this design
 
-I drew this in Fusion 360. The pictures are 3D renders, not photos of the print.
+I drew this in Fusion 360. The pictures are 3D renders, not photos of the print, and this page was written with AI help.
 
 ## Licence
 

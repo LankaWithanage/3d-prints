@@ -26,7 +26,7 @@ I printed the original. This file follows the outlines of that print, but the re
 
 ## About this design
 
-My own Fusion 360 design. The original file was lost, so I rebuilt it from my print file as a CadQuery script, with AI help writing the code. The pictures are 3D renders, not photos of the print.
+My own Fusion 360 design. I couldn't find the original file, so I rebuilt it from my print file as a CadQuery script, with AI help writing the code. The pictures are 3D renders, not photos of the print.
 
 ## Licence
 

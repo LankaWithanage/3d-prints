@@ -1,10 +1,10 @@
-# Narrow vacuum crevice nozzle (35 mm hose)
+# Narrow vacuum crevice nozzle (35.6 mm outside, 32 mm inside)
 
 Narrows a vacuum hose down to a 7 mm tube for keyboards, vents and tight corners. About 45 minutes to print.
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981573-narrow-vacuum-crevice-nozzle-35-mm-hose)
+[Get it on Printables](https://www.printables.com/model/1981573-narrow-vacuum-crevice-nozzle-356-mm-outside-32-mm)
 
 **Test status:** Rebuilt from my second version. The rebuild hasn't been printed
 
@@ -31,7 +31,7 @@ I printed the original. This file follows the outlines of that print, but the re
 
 ## About this design
 
-My own Fusion 360 design. The original file was lost, so I rebuilt it from my print file as a CadQuery script, with AI help writing the code. The pictures are 3D renders, not photos of the print.
+My own Fusion 360 design. I couldn't find the original file, so I rebuilt it from my print file as a CadQuery script, with AI help writing the code. The pictures are 3D renders, not photos of the print.
 
 ## Licence
 

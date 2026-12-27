@@ -17,7 +17,7 @@ A plain, sturdy bin for small tools and loose parts. I made it for a label maker
 
 ## Pegs
 
-Four split pegs snap into the holes. They're about 7 × 4.6 mm across and 26 mm apart, made for a pegboard with 1/4 in holes on a 1 in grid. Boards vary, so test one before you print a batch.
+Four split pegs snap into the holes. They're about 7 × 4.6 mm across, 25.7 mm apart sideways and 26.5 mm apart up and down, made for a pegboard with 1/4 in holes on a 1 in grid. Boards vary, so test one before you print a batch.
 
 ## Printing
 
@@ -30,7 +30,7 @@ This is the last version I printed. I haven't kept notes on the fit, so check th
 
 ## About this design
 
-I drew this in Fusion 360. The pictures are 3D renders, not photos of the print.
+I drew this in Fusion 360. The pictures are 3D renders, not photos of the print, and this page was written with AI help.
 
 ## Licence
 
