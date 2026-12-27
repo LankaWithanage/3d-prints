@@ -1,6 +1,6 @@
 # 3D prints
 
-Things I've designed for around the house and workshop. Each folder has print-ready STL files, STEP files for editing, and the CadQuery source.
+Things I've designed for around the house and workshop. Each folder has print-ready STL files. Most also have STEP files for editing, and many have the CadQuery source.
 
 **Gallery:** https://lankawithanage.github.io/3d-prints/
 
@@ -19,10 +19,21 @@ Things I've designed for around the house and workshop. Each folder has print-re
 | [Wall plate for Bose Solo 5 soundbar](models/bose-solo-5-wall-plate) | Not printed yet |
 | [Hanging ring for round plant pots (164 to 174 mm)](models/pot-hanger-ring) | Not printed yet |
 | [Fluted base cup for a soap dispenser (70 mm)](models/fluted-soap-dispenser-cup) | Not printed yet |
+| [Stepped remote caddy with 3 slots](models/stepped-remote-caddy) | My last printed version. No fit notes recorded |
+| [Remote control box with 6 slots](models/six-slot-remote-box) | My last printed version. No fit notes recorded |
+| [Slim honeycomb letter holder](models/letter-holder) | Rebuilt from my printed version. The rebuild hasn't been printed |
+| [Dish rack for 7 plates](models/dish-rack-7-plates) | My third version. No fit notes recorded |
+| [Wide angled phone stand](models/phone-stand) | My last printed version. No fit notes recorded |
+| [Raspberry Pi Zero 2 W case with camera cover](models/pi-zero-2w-case) | Base version 5, lid and camera cover version 2. No fit notes recorded |
+| [Triangular window blind guide](models/window-blind-guide) | Rebuilt from my fifth version. The rebuild hasn't been printed |
+| [Narrow vacuum crevice nozzle (35 mm hose)](models/vacuum-crevice-nozzle) | Rebuilt from my second version. The rebuild hasn't been printed |
+| [Snap-in pegboard bin](models/pegboard-bin) | My last printed version. No fit notes recorded |
+| [Snap-in pegboard holder for pencils and leads](models/pegboard-pencil-holder) | My last printed version. No fit notes recorded |
+| [Snap-in pegboard ring for a mini vacuum](models/pegboard-mini-vac-ring) | My last printed version. No fit notes recorded |
 
 ## Changing a design
 
-Most sizes are at the top of each script. With Python 3.10 or newer:
+In folders with a `.py` script, most sizes are at the top of it. With Python 3.10 or newer:
 
 ```
 pip install cadquery trimesh
@@ -32,7 +43,7 @@ python glass_stacker.py
 
 ## About
 
-The parts were designed around my own measurements, with AI help writing the CAD code. Pictures are 3D renders. Parts that carry weight should be tested gently before you rely on them.
+The parts were designed around my own measurements. Some I drew in Fusion 360, and others were written as CadQuery code with AI help. Each page says which. Pictures are 3D renders. Parts that carry weight should be tested gently before you rely on them.
 
 ## Licence
 
