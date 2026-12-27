@@ -4,6 +4,8 @@ A swirl-armed stand: six espresso cups hang around their stacked saucers. Only 1
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980343-espresso-cup-tree-for-6-cups-and-saucers)
+
 **Test status:** All 3 parts printed. Final assembly and loading not confirmed yet
 
 <!-- body -->

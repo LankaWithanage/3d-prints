@@ -4,6 +4,8 @@ Hangs digital calipers on a standard 1/4 in, 1 in grid pegboard. Uses 1.4 g of f
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980350-tiny-caliper-clip-for-14-in-pegboard-14-g)
+
 **Test status:** Fit not confirmed yet
 
 <!-- body -->

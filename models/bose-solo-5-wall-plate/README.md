@@ -4,6 +4,8 @@ Slim keyhole plate that hangs a Bose Solo 5 on its own two back screws. Includes
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980352-wall-plate-for-bose-solo-5-soundbar)
+
 **Test status:** Not printed yet
 
 <!-- body -->

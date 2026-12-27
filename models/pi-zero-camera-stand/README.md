@@ -4,6 +4,8 @@ Desk stand holding a Pi Zero W and camera board in one vented head on a ball joi
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980341-raspberry-pi-zero-camera-stand-with-ball-joint)
+
 **Test status:** Printed and in use. Revised head and post not separately confirmed
 
 <!-- body -->

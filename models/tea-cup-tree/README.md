@@ -4,6 +4,8 @@ A cast-iron style stand: eight 9 oz cups hang on two rings of hooks above their 
 
 ![3D render](render_2.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980344-tea-cup-tree-for-8-cups-and-saucers)
+
 **Test status:** Most parts printed. Not confirmed assembled and loaded. S-post and pillar have a small fix
 
 <!-- body -->

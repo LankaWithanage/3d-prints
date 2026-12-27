@@ -4,6 +4,8 @@ A one-screw bag hook with a 6 mm back plate and curved brace. Prints sideways so
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980348-strong-wall-hook-for-bags-prints-on-its-side)
+
 **Test status:** Load not confirmed yet
 
 <!-- body -->

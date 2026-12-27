@@ -4,6 +4,8 @@ Hides a power strip and its cables. Prints in halves on a 225 mm bed and joins w
 
 ![3D render](render_1.jpg)
 
+[Get it on Printables](https://www.printables.com/model/1980349-cable-management-box-for-power-strips-381-mm)
+
 **Test status:** Finished print not confirmed yet
 
 <!-- body -->
