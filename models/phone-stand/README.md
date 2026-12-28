@@ -4,7 +4,7 @@ A solid, wide desk stand that holds a phone sideways at an angle, with raised en
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981570-wide-angled-phone-stand)
+Get it on [Printables](https://www.printables.com/model/1981570-wide-angled-phone-stand) or [Thingiverse](https://www.thingiverse.com/thing:7461345)
 
 **Test status:** My last printed version. No fit notes recorded
 

@@ -4,7 +4,7 @@ Covers a rusty dispenser base. The dispenser stands on ribs, and water drains ou
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980354-fluted-base-cup-for-a-soap-dispenser-70-mm)
+Get it on [Printables](https://www.printables.com/model/1980354-fluted-base-cup-for-a-soap-dispenser-70-mm) or [Thingiverse](https://www.thingiverse.com/thing:7461339)
 
 **Test status:** Not printed yet
 

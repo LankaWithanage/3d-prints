@@ -4,7 +4,7 @@ A 45 degree triangular guide that keeps a window blind clear of what's beside it
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981572-triangular-window-blind-guide)
+Get it on [Printables](https://www.printables.com/model/1981572-triangular-window-blind-guide) or [Thingiverse](https://www.thingiverse.com/thing:7461348)
 
 **Test status:** Rebuilt from my fifth version. The rebuild hasn't been printed
 

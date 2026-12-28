@@ -4,7 +4,7 @@ Lets ribbed ramekins stack without wobbling: rims lock in underneath, bases sit 
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980347-ramekin-stacking-plate-row-of-3)
+Get it on [Printables](https://www.printables.com/model/1980347-ramekin-stacking-plate-row-of-3) or [Thingiverse](https://www.thingiverse.com/thing:7461330)
 
 **Test status:** Earlier version's pockets confirmed. This version's rim groove not confirmed yet
 

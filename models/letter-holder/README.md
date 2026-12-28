@@ -4,7 +4,7 @@ A slim desk or shelf holder for letters and small envelopes, with honeycomb cut-
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981566-slim-honeycomb-letter-holder)
+Get it on [Printables](https://www.printables.com/model/1981566-slim-honeycomb-letter-holder) or [Thingiverse](https://www.thingiverse.com/thing:7461343)
 
 **Test status:** Rebuilt from my printed version. The rebuild hasn't been printed
 

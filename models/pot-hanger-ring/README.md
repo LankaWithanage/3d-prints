@@ -4,7 +4,7 @@ Turns a plain round pot into a hanging planter. The pot wedges in the cone, and 
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980353-hanging-ring-for-round-plant-pots-164-to-174-mm)
+Get it on [Printables](https://www.printables.com/model/1980353-hanging-ring-for-round-plant-pots-164-to-174-mm) or [Thingiverse](https://www.thingiverse.com/thing:7461337)
 
 **Test status:** Not printed yet
 

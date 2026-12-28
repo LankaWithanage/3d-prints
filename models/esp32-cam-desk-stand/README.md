@@ -4,7 +4,7 @@ Desk stand for an ESP32-CAM on its MB base: vented head, clamping ball joint, hi
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980340-esp32-cam-desk-stand-with-ball-joint-ov5640)
+Get it on [Printables](https://www.printables.com/model/1980340-esp32-cam-desk-stand-with-ball-joint-ov5640) or [Thingiverse](https://www.thingiverse.com/thing:7461313)
 
 **Test status:** Printed and assembled. The post in this upload has a small fix that hasn't been reprinted
 

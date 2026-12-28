@@ -4,7 +4,7 @@ Six pencil holes, one wider hole and slim slots for a ruler or lead cases. Snaps
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981579-snap-in-pegboard-holder-for-pencils-and-leads)
+Get it on [Printables](https://www.printables.com/model/1981579-snap-in-pegboard-holder-for-pencils-and-leads) or [Thingiverse](https://www.thingiverse.com/thing:7461352)
 
 **Test status:** My last printed version. No fit notes recorded
 

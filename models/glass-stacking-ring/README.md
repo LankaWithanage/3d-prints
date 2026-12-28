@@ -4,7 +4,7 @@ A 12 g ring that sits between two whisky glasses so they stack without wobbling 
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980335-stacking-ring-for-rocks-glasses-81-mm-rim)
+Get it on [Printables](https://www.printables.com/model/1980335-stacking-ring-for-rocks-glasses-81-mm-rim) or [Thingiverse](https://www.thingiverse.com/thing:7460385)
 
 **Test status:** Fit confirmed: rim groove and 79.6 mm pocket
 

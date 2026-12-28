@@ -4,7 +4,7 @@ An open bin that snaps straight into a pegboard with four split pegs. No screws 
 
 ![3D render](render_2.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981578-snap-in-pegboard-bin)
+Get it on [Printables](https://www.printables.com/model/1981578-snap-in-pegboard-bin) or [Thingiverse](https://www.thingiverse.com/thing:7461351)
 
 **Test status:** My last printed version. No fit notes recorded
 

@@ -4,7 +4,7 @@ Three hexagon-cut slots in steps, so short remotes don't disappear behind tall o
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981563-stepped-remote-caddy-with-3-slots)
+Get it on [Printables](https://www.printables.com/model/1981563-stepped-remote-caddy-with-3-slots) or [Thingiverse](https://www.thingiverse.com/thing:7461340)
 
 **Test status:** My last printed version. No fit notes recorded
 

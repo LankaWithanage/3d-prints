@@ -4,7 +4,7 @@ Narrows a vacuum hose down to a 7 mm tube for keyboards, vents and tight corners
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981573-narrow-vacuum-crevice-nozzle-356-mm-outside-32-mm)
+Get it on [Printables](https://www.printables.com/model/1981573-narrow-vacuum-crevice-nozzle-356-mm-outside-32-mm) or [Thingiverse](https://www.thingiverse.com/thing:7461349)
 
 **Test status:** Rebuilt from my second version. The rebuild hasn't been printed
 

@@ -4,7 +4,7 @@ A low hexagon-cut box with six slots for remotes, pens or small tools. 178 × 69
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981565-remote-control-box-with-6-slots)
+Get it on [Printables](https://www.printables.com/model/1981565-remote-control-box-with-6-slots) or [Thingiverse](https://www.thingiverse.com/thing:7461341)
 
 **Test status:** My last printed version. No fit notes recorded
 

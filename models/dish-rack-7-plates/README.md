@@ -4,7 +4,7 @@ A one-piece rack that stands seven plates on edge to dry or store. Prints withou
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981567-dish-rack-for-7-plates)
+Get it on [Printables](https://www.printables.com/model/1981567-dish-rack-for-7-plates) or [Thingiverse](https://www.thingiverse.com/thing:7461344)
 
 **Test status:** My third version. No fit notes recorded
 

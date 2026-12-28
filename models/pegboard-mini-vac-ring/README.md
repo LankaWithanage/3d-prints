@@ -4,7 +4,7 @@ Hangs a small handheld vacuum, spray can or bottle on a pegboard. 60.5 mm inside
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981580-snap-in-pegboard-ring-for-a-mini-vacuum)
+Get it on [Printables](https://www.printables.com/model/1981580-snap-in-pegboard-ring-for-a-mini-vacuum) or [Thingiverse](https://www.thingiverse.com/thing:7461353)
 
 **Test status:** My last printed version. No fit notes recorded
 

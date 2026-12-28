@@ -4,7 +4,7 @@ A small vented case for a Pi Zero 2 W, with a separate camera cover. Three quick
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1981571-raspberry-pi-zero-2-w-case-with-camera-cover)
+Get it on [Printables](https://www.printables.com/model/1981571-raspberry-pi-zero-2-w-case-with-camera-cover) or [Thingiverse](https://www.thingiverse.com/thing:7461347)
 
 **Test status:** Base version 5, lid and camera cover version 2. No fit notes recorded
 

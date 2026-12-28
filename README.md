@@ -47,4 +47,4 @@ The parts were designed around my own measurements. Some I drew in Fusion 360, a
 
 ## Licence
 
-[CC BY 4.0](LICENSE). Credit "Lanka With" with a link to this page or to my [Printables profile](https://www.printables.com/@LankaWithana_1868364).
+[CC BY 4.0](LICENSE). Credit "Lanka With" with a link to this page or to my [Printables](https://www.printables.com/@LankaWithana_1868364) or [Thingiverse](https://www.thingiverse.com/lankawithanage) profile.

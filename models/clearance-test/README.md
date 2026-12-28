@@ -4,7 +4,7 @@ Six captive spinners with different gaps. Turn them with a 4 mm Allen key to fin
 
 ![3D render](render_1.jpg)
 
-[Get it on Printables](https://www.printables.com/model/1980342-print-in-place-clearance-test-015-to-040-mm)
+Get it on [Printables](https://www.printables.com/model/1980342-print-in-place-clearance-test-015-to-040-mm) or [Thingiverse](https://www.thingiverse.com/thing:7461316)
 
 **Test status:** Printed and used to tune my printer
 
